@@ -134,3 +134,47 @@
   .pipeline-diagram{padding:20px 16px}
 }
 
+/* ---- Plain-English redesign additions ---- */
+.hero h1.hero-h1-plain{white-space:normal;font-size:clamp(46px,4.6vw,70px);letter-spacing:-3.6px;line-height:1.08;max-width:620px}
+.hero-h1-plain .outlined{color:transparent;-webkit-text-stroke:1.15px #b7c3bc}
+.hero-visual .system-heading h2{font-size:21px;line-height:1.3}
+.enquiry-timeline{list-style:none;margin:20px 0 0;padding:0;position:relative}
+.enquiry-timeline li{display:grid;grid-template-columns:62px 1fr;gap:16px;position:relative;padding:0 0 16px}
+.enquiry-timeline li:before{content:'';position:absolute;left:73px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(213,238,131,.12)}
+.enquiry-timeline li:not(.t-last):after{content:'';position:absolute;left:77px;top:18px;bottom:-2px;width:1px;background:#42584f}
+.enquiry-timeline li>div{padding-left:22px}
+.t-time{font-family:var(--font-display);font-size:11px;font-weight:800;color:var(--lime);letter-spacing:.3px;padding-top:2px;text-align:right}
+.enquiry-timeline strong{display:block;font-family:var(--font-display);font-size:14px;letter-spacing:-.2px;color:#eef4ee}
+.enquiry-timeline p{font-size:12px;line-height:1.55;color:#9fb1aa;margin:3px 0 0}
+.enquiry-timeline li.t-last{padding-bottom:0}
+.float-card-right{top:8px}
+.capability-grid-six{grid-template-columns:repeat(3,minmax(0,1fr))}
+.capability-grid-six .service-card{min-height:300px;padding-bottom:26px;display:flex;flex-direction:column}
+.capability-grid-six .service-card h3{margin-top:42px}
+.capability-grid-six .service-card p{min-height:0;font-size:13px;flex:1}
+.service-link{font-size:12px;font-weight:800;color:#3f5c48;border-top:1px solid #e6ece4;padding-top:14px;margin-top:14px;display:flex;justify-content:space-between}
+.service-primary .service-link{border-color:rgba(51,73,40,.18);color:#243824}
+.service-link span{font-size:16px}
+.steps-grid-three{grid-template-columns:repeat(3,1fr);gap:36px}
+.steps-grid-three .step p{max-width:320px}
+.founder-quote{margin:8px 0 0;padding:24px 26px;background:#ebeee7;border-left:3px solid var(--lime);border-radius:0 6px 6px 0}
+.founder-quote p{font-family:var(--font-display);font-size:16px;font-weight:600;line-height:1.65;letter-spacing:-.2px;color:#263a30;margin:0 0 12px}
+.founder-quote cite{font-style:normal;font-size:12px;font-weight:800;color:#6c8974;letter-spacing:.4px}
+.founding-band{background:#e7ecdf;padding:80px 0}
+.founding-inner{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.founding-inner h2{font-family:var(--font-display);font-weight:800;letter-spacing:-2.4px;line-height:1.2;font-size:clamp(32px,3.6vw,50px);margin:24px 0 16px}
+.founding-inner h2 em{font-style:normal;color:#789780}
+.founding-inner p{font-size:15px;line-height:1.85;color:#5f6f67;max-width:620px;margin:0}
+.button-dark{background:var(--deep);color:var(--lime)}
+.button-dark:hover{background:#223031}
+.principles{padding-top:0}.partner-cards+*{}
+.partner-cards{grid-template-columns:repeat(2,1fr)}
+.partner-cards>div{display:flex;flex-direction:column}
+.partner-cards p{flex:1;margin-bottom:22px}
+.partner-cards .dark-link{align-self:start}
+.contact-copy h2{font-size:clamp(40px,4.4vw,62px);letter-spacing:-3px}
+@media(max-width:1120px){.capability-grid-six .service-card h3{font-size:20px}}
+@media(max-width:920px){.capability-grid-six{grid-template-columns:repeat(2,1fr)}.capability-grid-six .service-card{min-height:280px}.founding-inner{display:block}.founding-inner .button{margin-top:26px}.hero h1.hero-h1-plain{max-width:none;font-size:clamp(46px,7vw,68px)}}
+@media(max-width:680px){.hero h1.hero-h1-plain{font-size:clamp(38px,9.4vw,52px);letter-spacing:-2.2px}.capability-grid-six{grid-template-columns:1fr}.capability-grid-six .service-card{min-height:unset}.steps-grid-three{grid-template-columns:1fr;gap:28px}.partner-cards{grid-template-columns:1fr}.founding-band{padding:64px 0}.enquiry-timeline li{grid-template-columns:50px 1fr;gap:12px}.enquiry-timeline li:before{left:57px}.enquiry-timeline li:not(.t-last):after{left:61px}.enquiry-timeline li>div{padding-left:18px}.t-time{font-size:10px}.enquiry-timeline strong{font-size:13px}.contact-copy h2{font-size:40px;letter-spacing:-2px}}
+@media(max-width:395px){.hero h1.hero-h1-plain{font-size:36px}}
+#partners .principles-inner{border-top:0}
